@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "drifter",
+  "version": "2.2.0",
+  "name": "Drifter",
+  "description": "Every death drops you somewhere random in the world. Full-size world border, safe landing spots, death coordinates, settings screen.",
+  "authors": [
+    "Vidmiss"
+  ],
+  "license": "MIT",
+  "icon": "assets/drifter/icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.6 <26.5"
+  }
+}

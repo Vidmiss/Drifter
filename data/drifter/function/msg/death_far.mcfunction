@@ -1,0 +1,1 @@
+$tellraw @s [{text:"Drifter ",color:"aqua"},{text:"You died at ",color:"gray"},{text:"$(fdx) $(fdy) $(fdz)",color:"white",underlined:true,click_event:{action:"copy_to_clipboard",value:"$(dx) $(dy) $(dz)"},hover_event:{action:"show_text",value:"Click to copy"}},{text:" in $(dim), about ",color:"gray"},{text:"$(dist)",color:"gold"},{text:" blocks from here.",color:"gray"}]
