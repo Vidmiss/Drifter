@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Drifter",
+    "color": "aqua"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 280,
+    "contents": [
+      {
+        "text": "Every death sends you to a random safe spot in the world.\n",
+        "color": "white"
+      },
+      {
+        "text": "Your death point is the only way back to your stuff, so write it down.",
+        "color": "gray"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "label": "Where did I die?",
+      "tooltip": "Shows your last death point and how far away it is",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger drifter set 1"
+      }
+    },
+    {
+      "label": "Current rules",
+      "tooltip": "Shows how this server has Drifter set up",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger drifter set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "Settings (operators)",
+        "color": "gold"
+      },
+      "tooltip": "Opens the settings screen. Needs operator permission.",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function drifter:settings"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": "Close"
+  }
+}

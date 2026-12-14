@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "Drifter: every death drops you somewhere random",
+    "pack_format": 80,
+    "supported_formats": [
+      80,
+      129
+    ],
+    "min_format": 80,
+    "max_format": 129
+  }
+}
