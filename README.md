@@ -1,4 +1,4 @@
-# Drifter 2.2.0: data pack (Minecraft 1.21 – 26.4)
+# Drifter 2.2.1: data pack (Minecraft 1.21 – 26.4)
 
 One data pack for every version. `pack.mcmeta` overlays pick the right files:
 `data/` for 1.21–1.21.4, `drifter_1_21_5/` for 1.21.5, `drifter_1_21_6/` for 1.21.6–26.4.
