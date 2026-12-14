@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"Drifter ","color":"aqua"},{"text":"centre set to X ","color":"gray"},{"text":"$(cx)","color":"white"},{"text":", Z ","color":"gray"},{"text":"$(cz)","color":"white"},{"text":". It only matters when the world area is smaller than the whole border.","color":"gray"}]
