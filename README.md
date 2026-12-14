@@ -27,6 +27,19 @@ Runs on Minecraft Java **1.21 to 26.4** as a data pack, a Paper plugin, or a Fab
 | NeoForge | `Drifter-neoforge-1.21-1.21.4` | `Drifter-neoforge-1.21.5` | `Drifter-neoforge-1.21.6-26.4` |
 | Forge | `Drifter-forge-1.21-1.21.4` | `Drifter-forge-1.21.5` | `Drifter-forge-1.21.6-26.4` |
 
+## Branches
+Every download also lives unpacked on its own branch, with a `build.sh` that rebuilds it:
+
+| Branch | Builds |
+|---|---|
+| `datapack` | `Drifter-datapack-1.21-26.4.zip` |
+| `paper/1.21-1.21.4`, `paper/1.21.5`, `paper/1.21.6-26.4` | Paper plugin jars (Java source + pack) |
+| `fabric/1.21-1.21.4`, `fabric/1.21.5`, `fabric/1.21.6-26.4` | Fabric jars |
+| `neoforge/1.21-1.21.4`, `neoforge/1.21.5`, `neoforge/1.21.6-26.4` | NeoForge jars |
+| `forge/1.21-1.21.4`, `forge/1.21.5`, `forge/1.21.6-26.4` | Forge jars |
+
+They are generated from `main`: edit here, then run `python3 release.py && python3 make_branches.py`.
+
 ## Building
 Needs Python 3 and a JDK 21+.
 
