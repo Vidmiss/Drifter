@@ -52,6 +52,8 @@ python3 gen_pack.py   # writes the pack source into ./drifter
 python3 release.py    # builds every download into ./dist
 ```
 
+`icon.py` draws the 32×32 pixel-art icon (`pack.png`) from a hand-placed grid.
+
 `paper/build.gradle.kts` builds the plugin against the real Paper API instead, if you prefer.
 
 ## How the versions are handled

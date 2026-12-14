@@ -2,7 +2,7 @@
 """Creates one orphan branch per download in ./branches/<name>/ (unpacked, with README and build.sh)."""
 import os, shutil, subprocess, zipfile, stat
 
-V = "2.2.0"
+V = "2.2.1"
 RANGES = ["1.21-1.21.4", "1.21.5", "1.21.6-26.4"]
 OUT = "branches"
 LOADER_NOTE = {

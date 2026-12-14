@@ -12,7 +12,7 @@ import io, json, os, re, shutil, subprocess, zipfile
 
 import build_multi
 
-VERSION = "2.2.0"
+VERSION = "2.2.1"
 DESC = "Every death drops you somewhere random in the world. Full-size world border, safe landing spots, death coordinates, settings screen."
 GROUPS = [
     # name,     label,           fabric range,        maven range,           pack formats, paper range (min, max exclusive)

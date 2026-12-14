@@ -1,5 +1,5 @@
 name: Drifter
-version: '2.2.0'
+version: '2.2.1'
 main: drifter.paper.DrifterPlugin
 api-version: '1.21'
 load: STARTUP
