@@ -1,0 +1,7 @@
+name: Drifter
+version: '2.2.0-mc1.21-1.21.4'
+main: drifter.paper.DrifterPlugin
+api-version: '1.21'
+load: STARTUP
+description: Every death drops you somewhere random in the world. Installs and updates the Drifter data pack.
+authors: [Vidmiss]
