@@ -1,0 +1,19 @@
+modLoader="lowcodefml"
+loaderVersion="[0,)"
+license="MIT"
+showAsDataPack=false
+
+[[mods]]
+modId="drifter"
+version="2.2.0"
+displayName="Drifter"
+authors="Vidmiss"
+logoFile="drifter.png"
+description='''Every death drops you somewhere random in the world. Full-size world border, safe landing spots, death coordinates, settings screen.'''
+
+[[dependencies.drifter]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21,1.21.5)"
+ordering="NONE"
+side="BOTH"
