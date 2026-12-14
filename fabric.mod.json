@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "drifter",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "name": "Drifter",
   "description": "Every death drops you somewhere random in the world. Full-size world border, safe landing spots, death coordinates, settings screen.",
   "authors": [
