@@ -5,7 +5,7 @@ showAsDataPack=false
 
 [[mods]]
 modId="drifter"
-version="2.2.0"
+version="2.2.1"
 displayName="Drifter"
 authors="Vidmiss"
 logoFile="drifter.png"
