@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"Drifter ","color":"aqua"},{"text":"You have drifted ","color":"gray"},{"text":"$(cnt)","color":"white"},{"text":" times. Longest drift from a death point: ","color":"gray"},{"text":"$(far)","color":"white"},{"text":" blocks.","color":"gray"}]

@@ -1,0 +1,43 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Drifter",
+        "color": "aqua"
+      },
+      {
+        "text": "\nEvery death drops you somewhere random",
+        "color": "gray"
+      }
+    ],
+    "pack_format": 48,
+    "supported_formats": [
+      48,
+      129
+    ],
+    "min_format": 48,
+    "max_format": 129
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": {
+          "min_inclusive": 71,
+          "max_inclusive": 79
+        },
+        "min_format": 71,
+        "max_format": 79,
+        "directory": "drifter_1_21_5"
+      },
+      {
+        "formats": {
+          "min_inclusive": 80,
+          "max_inclusive": 129
+        },
+        "min_format": 80,
+        "max_format": 129,
+        "directory": "drifter_1_21_6"
+      }
+    ]
+  }
+}
